@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Santa</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 700px;
+  padding: 30px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.3);
+  animation: fadeIn 1.5s ease;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  opacity: 0.7;
+  margin-bottom: 30px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.section p {
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+button {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #38bdf8, #6366f1);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px #38bdf8;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <h1>I Owe You a Real Apology, Santa</h1>
+    <p class="subtitle">Not just words… something from the heart</p>
+
+    <div class="section">
+      <h3>What I Did</h3>
+      <p>I know I messed up. I shouldn’t have ______. I didn’t think properly, and it hurt you… and that’s on me.</p>
+    </div>
+
+    <div class="section">
+      <h3>What I Feel</h3>
+      <p>You matter to me more than I showed. Seeing you hurt because of me… doesn’t feel right.</p>
+    </div>
+
+    <div class="section">
+      <h3>No Excuses</h3>
+      <p>I’m not going to justify anything. I was wrong. Simple as that.</p>
+    </div>
+
+    <div class="section">
+      <h3>What I’ll Change</h3>
+      <p>I’ll be more careful, more aware, and make sure I don’t repeat this again.</p>
+    </div>
+
+    <div class="section">
+      <h3>Final</h3>
+      <p>I don’t expect instant forgiveness… but I genuinely want to make things right. I’m really sorry, Santa.</p>
+    </div>
+
+    <button onclick="showMessage()">Click if you forgive me 🤍</button>
+
+  </div>
+</div>
+
+<script>
+function showMessage() {
+  alert("Thank you... this really means a lot to me ❤️");
+}
+</script>
+
+</body>
+</html>
